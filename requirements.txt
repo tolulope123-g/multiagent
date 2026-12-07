@@ -9,3 +9,4 @@ trafilatura
 requests
 lxml
 python-dotenv
+readability-lxml
